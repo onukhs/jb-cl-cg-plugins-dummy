@@ -1,0 +1,21 @@
+This is a plain text file for CodeLock plugin testing.
+
+Try locking:
+- one line
+- several lines
+- part of a line
+- the whole file content
+
+  - one line
+- several lines
+- part of a line
+- the whole file content
+
+public abstract class BaseService {
+
+    public abstract String getServiceName();
+
+    public void log(String message) {
+        System.out.println("[LOG] " + message);
+    }
+}
